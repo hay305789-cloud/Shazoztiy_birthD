@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday شذوذتي</title>
+  <style>
+    :root {
+      --bg: #d9dde2;          /* رصاصي فاتح مريح */
+      --card: #eef1f4;        /* رصاصي أفتح للكروت */
+      --wine: #5a1222;        /* نبيتي غني */
+      --slate: #6b7280;       /* رصاصي متوسط */
+      --text: #251317;        /* نبيتي غامق جداً للقراءة */
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(180deg, #cfd5dc 0%, var(--bg) 55%, #c5ccd4 100%);
+      color: var(--text);
+      padding: 20px 14px 55px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .message-box {
+      background: var(--card);
+      border: 2px dashed var(--wine);
+      border-radius: 22px;
+      padding: 22px 18px;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(37, 19, 23, 0.12);
+    }
+
+    .message-title {
+      color: var(--wine);
+      font-size: 24px;
+      font-weight: 800;
+      margin: 0 0 12px;
+    }
+
+    .message-text {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.9;
+      white-space: pre-line;
+    }
+
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 999px;
+      padding: 15px 18px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 16px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-wine {
+      background: var(--wine);
+      color: #f3f4f6;
+      letter-spacing: 0.4px;
+      box-shadow: 0 8px 18px rgba(90, 18, 34, 0.22);
+    }
+
+    .btn-slate {
+      background: var(--slate);
+      color: #fff;
+      border: 1.5px solid var(--wine);
+      letter-spacing: 0.4px;
+    }
+
+    .music-box {
+      margin-top: 14px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--wine);
+      font-size: 15px;
+      font-weight: 700;
+      margin: 18px 0 8px;
+      line-height: 1.6;
+    }
+
+    .media-grid {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .media-card {
+      background: var(--card);
+      border: 1px solid rgba(90, 18, 34, 0.18);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: 0 8px 20px rgba(37, 19, 23, 0.08);
+    }
+
+    .media-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--wine);
+      margin-bottom: 8px;
+      text-align: right;
+    }
+
+    .media-card img,
+    .media-card video {
+      width: 100%;
+      border-radius: 14px;
+      display: block;
+      background: #181a1d;
+    }
+
+    .secret-box {
+      display: none;
+      margin-top: 14px;
+      background: var(--card);
+      border: 2px solid var(--wine);
+      border-radius: 18px;
+      padding: 18px;
+      text-align: center;
+      line-height: 1.9;
+      color: var(--wine);
+      font-weight: 600;
+      white-space: pre-line;
+      box-shadow: 0 10px 24px rgba(90, 18, 34, 0.12);
+    }
+
+    .secret-box.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 1. الرسالة الرئيسية -->
+    <div class="message-box">
+      <h1 class="message-title">كل سنة وإنتِ طيبة يا شذوذتي 💗</h1>
+      <p class="message-text">شذوذتي حبيبتي كل سنه وانتي طيبه يا حبيبتي
+عارفه انك مش بتهتمي ب اعياد الميلاد بس اظن ان دا هيبقي احلي عيد ميلاد يعدي عليكي علشان عرفتينا 😂😘
+سورييي المهم نرجع لكلامنا بصي مش بعرف اقول كلام حلو كتير بس بجد بحمد ربنا أنه حكم في طريقي واني عرفتك طول عمري بحاول اخلي علاقاتي ب الناس سطحيه الا انتي عايزة اتعمق ف صحوبيتنا وناخد ع بعض ارتحت ليكي بجد اووي وحسيت انك شبهي ف كل حاجه تفكير وروح ودم كل حاجه مع اننا لسه عارفين بعض مش من كتير بس لما ربنا يريد خلنا نتقابل لسبب وان شاء الله يكون سبب خير ي حبيبتي ويجعلنا معمرين مع بعض كل ويجعل حياتك كلها خير وتكوين بصحه وسعاده واعلي المراتب دايما ي شذوذتي love you 🫂💗</p>
+    </div>
+
+    <!-- 2. الأغنية -->
+    <div class="music-box">
+      <audio id="bgMusic" src="song.mp3" loop preload="metadata"></audio>
+      <button type="button" class="btn btn-wine" id="toggleMusicBtn">🎵 تشغيل الأغنية</button>
+    </div>
+
+    <!-- 3. الصور والفيديوهات بالتسلسل المطلوب -->
+    <button type="button" class="btn btn-wine" id="toggleMediaBtn">OUR PHOTOS &amp; VIDEOS</button>
+
+    <p class="section-subtitle" id="mediaSubtitle">لحظات قليلة بس بتفرق مع الناس الصح 🤍</p>
+
+    <div class="media-grid" id="mediaGrid">
+      <div class="media-card">
+        <div class="media-label">صورة 1</div>
+        <img src="photo1.jpg" alt="صورة 1" />
+      </div> <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday شذوذتي</title>
+  <style>
+    :root {
+      --bg: #d9dde2;          /* رصاصي فاتح مريح */
+      --card: #eef1f4;        /* رصاصي أفتح للكروت */
+      --wine: #5a1222;        /* نبيتي غني */
+      --slate: #6b7280;       /* رصاصي متوسط */
+      --text: #251317;        /* نبيتي غامق جداً للقراءة */
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(180deg, #cfd5dc 0%, var(--bg) 55%, #c5ccd4 100%);
+      color: var(--text);
+      padding: 20px 14px 55px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .message-box {
+      background: var(--card);
+      border: 2px dashed var(--wine);
+      border-radius: 22px;
+      padding: 22px 18px;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(37, 19, 23, 0.12);
+    }
+
+    .message-title {
+      color: var(--wine);
+      font-size: 24px;
+      font-weight: 800;
+      margin: 0 0 12px;
+    }
+
+    .message-text {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.9;
+      white-space: pre-line;
+    }
+
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 999px;
+      padding: 15px 18px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 16px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-wine {
+      background: var(--wine);
+      color: #f3f4f6;
+      letter-spacing: 0.4px;
+      box-shadow: 0 8px 18px rgba(90, 18, 34, 0.22);
+    }
+
+    .btn-slate {
+      background: var(--slate);
+      color: #fff;
+      border: 1.5px solid var(--wine);
+      letter-spacing: 0.4px;
+    }
+
+    .music-box {
+      margin-top: 14px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--wine);
+      font-size: 15px;
+      font-weight: 700;
+      margin: 18px 0 8px;
+      line-height: 1.6;
+    }
+
+    .media-grid {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .media-card {
+      background: var(--card);
+      border: 1px solid rgba(90, 18, 34, 0.18);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: 0 8px 20px rgba(37, 19, 23, 0.08);
+    }
+
+    .media-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--wine);
+      margin-bottom: 8px;
+      text-align: right;
+    }
+
+    .media-card img,
+    .media-card video {
+      width: 100%;
+      border-radius: 14px;
+      display: block;
+      background: #181a1d;
+    }
+
+    .secret-box {
+      display: none;
+      margin-top: 14px;
+      background: var(--card);
+      border: 2px solid var(--wine);
+      border-radius: 18px;
+      padding: 18px;
+      text-align: center;
+      line-height: 1.9;
+      color: var(--wine);
+      font-weight: 600;
+      white-space: pre-line;
+      box-shadow: 0 10px 24px rgba(90, 18, 34, 0.12);
+    }
+
+    .secret-box.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 1. الرسالة الرئيسية -->
+    <div class="message-box">
+      <h1 class="message-title">كل سنة وإنتِ طيبة يا شذوذتي 💗</h1>
+      <p class="message-text">شذوذتي حبيبتي كل سنه وانتي طيبه يا حبيبتي
+عارفه انك مش بتهتمي ب اعياد الميلاد بس اظن ان دا هيبقي احلي عيد ميلاد يعدي عليكي علشان عرفتينا 😂😘
+سورييي المهم نرجع لكلامنا بصي مش بعرف اقول كلام حلو كتير بس بجد بحمد ربنا أنه حكم في طريقي واني عرفتك طول عمري بحاول اخلي علاقاتي ب الناس سطحيه الا انتي عايزة اتعمق ف صحوبيتنا وناخد ع بعض ارتحت ليكي بجد اووي وحسيت انك شبهي ف كل حاجه تفكير وروح ودم كل حاجه مع اننا لسه عارفين بعض مش من كتير بس لما ربنا يريد خلنا نتقابل لسبب وان شاء الله يكون سبب خير ي حبيبتي ويجعلنا معمرين مع بعض كل ويجعل حياتك كلها خير وتكوين بصحه وسعاده واعلي المراتب دايما ي شذوذتي love you 🫂💗</p>
+    </div>
+
+    <!-- 2. الأغنية -->
+    <div class="music-box">
+      <audio id="bgMusic" src="song.mp3" loop preload="metadata"></audio>
+      <button type="button" class="btn btn-wine" id="toggleMusicBtn">🎵 تشغيل الأغنية</button>
+    </div> 
+
+    <!-- 3. الصور والفيديوهات بالتسلسل المطلوب -->
+    <button type="button" class="btn btn-wine" id="toggleMediaBtn">OUR PHOTOS &amp; VIDEOS</button>
+
+    <p class="section-subtitle" id="mediaSubtitle">لحظات قليلة بس بتفرق مع الناس الصح 🤍</p>
+
+    <div class="media-grid" id="mediaGrid">
+      <div class="media-card">
+        <div class="media-label">صورة 1</div>
+        <img src="photo1.jpg" alt="صورة 1" />
+      </div>
+
+      <div class="media-card">
+        <div class="media-label">صورة 2</div>
+        <img src="photo2.jpg" alt="صورة 2" />
+      </div>
+
+      <div class="media-card">
+        <div class="media-label">فيديو 1</div>
+        <video class="memory-video" controls playsinline preload="metadata">
+          <source src="video1.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div class="media-card">
+        <div class="media-label">صورة 3</div>
+        <img src="photo3.jpg" alt="صورة 3" />
+      </div>
+
+      <div class="media-card">
+        <div class="media-label">فيديو 2</div>
+        <video class="memory-video" controls playsinline preload="metadata">
+          <source src="video2.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+
+    <!-- 4. الرسالة السرية في الختام -->
+    <button type="button" class="btn btn-slate" id="secretBtn">SECRET MESSAGE</button>
+    <div class="secret-box" id="secretBox">في ناس بتعدي عادي وناس بتسيب اثر  وانتي من الناس الي عمرها م هتعدي عادي وهتسيب كل حاجه حلو مش متخيله اني قدرت الاقي صحبه فاهماني ومتفقين 
+خلاص مش عايزة احسدنا 😂 
+دا ميمنعش اني هقرفك 🙄😂🫂</div>
+  </div>
+
+  <script>
+    const bgMusic = document.getElementById("bgMusic");
+    const toggleMusicBtn = document.getElementById("toggleMusicBtn");
+    const toggleMediaBtn = document.getElementById("toggleMediaBtn");
+    const mediaGrid = document.getElementById("mediaGrid");
+    const mediaSubtitle = document.getElementById("mediaSubtitle");
+    const videos = document.querySelectorAll(".memory-video");
+    const secretBtn = document.getElementById("secretBtn");
+    const secretBox = document.getElementById("secretBox");
+
+    toggleMediaBtn.addEventListener("click", () => {
+      const isHidden = mediaGrid.style.display === "none";
+      mediaGrid.style.display = isHidden ? "grid" : "none";
+      mediaSubtitle.style.display = isHidden ? "block" : "none";
+    });
+
+    toggleMusicBtn.addEventListener("click", async () => {
+      if (bgMusic.paused) {
+        videos.forEach((v) => v.pause());
+        try {
+          await bgMusic.play();
+          toggleMusicBtn.textContent = "⏸️ إيقاف الأغنية";
+        } catch (e) {
+          toggleMusicBtn.textContent = "تأكد من رفع song.mp3";
+        }
+      } else {
+        bgMusic.pause();
+        toggleMusicBtn.textContent = "🎵 تشغيل الأغنية";
+      }
+    });
+
+    videos.forEach((video) => {
+      video.addEventListener("play", () => {
+        if (!bgMusic.paused) {
+          bgMusic.pause();
+          toggleMusicBtn.textContent = "🎵 تشغيل الأغنية";
+        }
+      });
+    });
+
+    secretBtn.addEventListener("click", () => {
+      secretBox.classList.toggle("show");
+    });
+  </script>
+</body>
+</html>
+
+
+      <div class="media-card">
+        <div class="media-label">صورة 2</div>
+        <img src="photo2.jpg" alt="صورة 2" />
+      </div>
+
+      <div class="media-card">
+        <div class="media-label">فيديو 1</div>
+        <video class="memory-video" controls playsinline preload="metadata">
+          <source src="video1.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div class="media-card">
+        <div class="media-label">صورة 3</div>
+        <img src="photo3.jpg" alt="صورة 3" />
+      </div>
+
+      <div class="media-card">
+        <div class="media-label">فيديو 2</div>
+        <video class="memory-video" controls playsinline preload="metadata">
+          <source src="video2.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+
+    <!-- 4. الرسالة السرية في الختام -->
+    <button type="button" class="btn btn-slate" id="secretBtn">SECRET MESSAGE</button>
+    <div class="secret-box" id="secretBox">في ناس بتعدي عادي وناس بتسيب اثر  وانتي من الناس الي عمرها م هتعدي عادي وهتسيب كل حاجه حلو مش متخيله اني قدرت الاقي صحبه فاهماني ومتفقين 
+خلاص مش عايزة احسدنا 😂 
+دا ميمنعش اني هقرفك 🙄😂🫂</div>
+  </div>
+
+  <script>
+    const bgMusic = document.getElementById("bgMusic");
+    const toggleMusicBtn = document.getElementById("toggleMusicBtn");
+    const toggleMediaBtn = document.getElementById("toggleMediaBtn");
+    const mediaGrid = document.getElementById("mediaGrid");
+    const mediaSubtitle = document.getElementById("mediaSubtitle");
+    const videos = document.querySelectorAll(".memory-video");
+    const secretBtn = document.getElementById("secretBtn");
+    const secretBox = document.getElementById("secretBox");
+
+    toggleMediaBtn.addEventListener("click", () => {
+      const isHidden = mediaGrid.style.display === "none";
+      mediaGrid.style.display = isHidden ? "grid" : "none";
+      mediaSubtitle.style.display = isHidden ? "block" : "none";
+    });
+
+    toggleMusicBtn.addEventListener("click", async () => {
+      if (bgMusic.paused) {
+        videos.forEach((v) => v.pause());
+        try {
+          await bgMusic.play();
+          toggleMusicBtn.textContent = "⏸️ إيقاف الأغنية";
+        } catch (e) {
+          toggleMusicBtn.textContent = "تأكد من رفع song.mp3";
+        }
+      } else {
+        bgMusic.pause();
+        toggleMusicBtn.textContent = "🎵 تشغيل الأغنية";
+      }
+    });
+
+    videos.forEach((video) => {
+      video.addEventListener("play", () => {
+        if (!bgMusic.paused) {
+          bgMusic.pause();
+          toggleMusicBtn.textContent = "🎵 تشغيل الأغنية";
+        }
+      });
+    });
+
+    secretBtn.addEventListener("click", () => {
+      secretBox.classList.toggle("show");
+    });
+  </script>
+</body>
+</html>
